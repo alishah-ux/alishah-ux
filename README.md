@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ali Shah
 
-<!--
-**alishah-ux/alishah-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build and run small, focused websites — free tools and plain-language guides
+in English and German.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Calcly](https://calclytools.com) — 62 free online calculators (mortgage,
+  percentage, sleep, BMI, GPA and more) with step-by-step guides, no sign-up.
+- [Elite Protocol](https://eliteprotocol.store) — personal finance guides on
+  net worth, online earning, saving and investing basics.
+- [DriveProtocol](https://cars.eliteprotocol.store) — car reviews, buying
+  guides and free car tools like a depreciation calculator.
+- [Große Hunderassen](https://hunde.eliteprotocol.store) — German-language
+  breed profiles and care guides for large dog breeds.
+- [TVöD Rechner](https://tvod.calclytools.com) — free German TVöD salary
+  calculator for public-sector employees, with guides to pay grades and steps.
